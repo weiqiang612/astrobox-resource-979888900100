@@ -1,0 +1,34 @@
+{
+  "item": {
+    "id": "979888900100",
+    "restype": "watchface",
+    "name": "小筑 · 向海而行",
+    "description": "小筑走过八步，海边就过了一天。56 帧像素动画，轻点心率、步数和天气可查看详情。V1.1 为小屋冒号添上独立描边，调整数字间距。息屏时，月光下的小屋留着一盏灯。",
+    "preview": [
+      "media/01-cycle.webp",
+      "media/05-time.png",
+      "media/03-details.webp",
+      "media/02-weather.webp",
+      "media/04-device.webp"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "weiqiang",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.1.0",
+      "file_name": "downloads/Xiaozhu-Seaside-v1.1-9Pro.bin",
+      "versionCode": 65792
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
