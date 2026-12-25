@@ -5,13 +5,13 @@
     "name": "八步朝暮",
     "description": "小筑走过八步，海边就过了一天。56 帧像素动画里，电车驶过，夕阳落下，灯塔亮起。轻点心率、步数或天气即可跳转，电池图标随电量分级变色。息屏时，月光下的小屋为小筑留着一盏灯。",
     "preview": [
-      "media/01-cycle.webp",
+      "media/preview.webp",
       "media/02-xiaozhu.png",
       "media/03-aod.png",
       "media/04-details.png"
     ],
     "icon": "media/icon.png",
-    "cover": "media/cover.webp",
+    "cover": "media/cover.png",
     "author": [
       {
         "name": "weiqiang",
